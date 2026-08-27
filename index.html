@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="sv">
+    <head>
+        <meta charset="UTF-8">
+        <title>Sanrio Memory Game</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        
+        <div id="start-screen" class="screen">
+             <h1>🎀 Sanrio Memory Game 🎀</h1>
+             <p>Välj nivå:</p>
+             <div class="buttons">
+                <button data-level="easy"> 3 par</button>
+                <button data-level="medium"> 6 par</button>
+                <button data-level="hard">9 par</button>
+             </div>
+        </div>
+
+   <div id="game-screen" class="screen hidden">
+    <h2 id="level-title"></h2>
+    <p id="moves">Drag: 0</p>
+    <div id="game-board" class="board"></div>
+    <button id="back-to-menu">⬅ Till startmeny</button>
+   </div>
+
+   <div id="win-screen" class="screen hidden">
+        <h1>🎉 Du vann! 🎉</h1>
+        <p id="win-message"></p>
+        <button id="play-again">Spela igen</button>
+        <button id="back-menu-win">⬅ Till startmeny</button>
+    </div>
+
+    <audio id="click-sound" src="sounds/click.mp3"></audio>
+    <audio id="match-sound" src="sounds/match.mp3"></audio>
+    <audio id="wrong-sound" src="sounds/wrong.mp3"></audio>
+
+    <script src="script.js"></script>
+    </body>
+</html>
